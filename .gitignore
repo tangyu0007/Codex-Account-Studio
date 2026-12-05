@@ -1,4 +1,7 @@
-*.zip
-*.exe
-*.pem
-*.key
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/announcements.json
+!/latest.json
+!/latest.json.sig

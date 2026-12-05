@@ -1,10 +1,28 @@
-# Codex Account Studio 下载
+# Codex Account Studio
 
-Windows 便携版请从 [Releases](https://github.com/tangyu0007/Codex-Account-Studio/releases/latest) 下载 `Codex-Account-Studio-portable.zip`，完整解压后运行 `codex-account-studio.exe`。
+Codex 账号管理、切换和本地 API 桌面工具。本仓库只提供 Windows 便携版下载、公告和更新记录。
 
-应用侧栏会显示当前版本与最新版本。有新版时点击“更新”，应用会下载、校验、替换并重启。旧版文件保留在便携目录的 `.cas-backup-*` 文件夹中，更新失败时会尝试回滚。
+## 下载与使用
 
-此仓库只用于分发安装包、版本清单和公告，不存放开发项目源码。便携包内的第三方许可文件仍适用。
+1. 从 [最新 Release](https://github.com/tangyu0007/Codex-Account-Studio/releases/latest) 下载 `Codex-Account-Studio-portable.zip`。
+2. 将 ZIP **完整解压**到单独文件夹，运行 `codex-account-studio.exe`。不要直接在压缩包预览窗口里启动。
+3. 在应用中登录或导入账号；使用本地 API 时，从应用内操作“接入并重启 Codex”。
+
+需要 Windows WebView2 运行环境。使用账密与 2FA 自动登录入口时，本机还需要 Python 3、Node.js 和便携包内的登录组件；其他登录方式按应用内提示操作。
+
+## 功能与更新
+
+- 管理多个 Codex 账号，查看额度并切换当前账号。
+- 管理本地 API 账号池、连接状态、用量和会话。
+- 显示当前版本与最新版本；有新版时可在应用内点击“更新”。
+
+每次更新的具体内容见 [更新记录](CHANGELOG.md)，每个 GitHub Release 页面也显示该版本的变更。
+
+应用更新会核对签名和 SHA-256，替换文件后重启。旧版文件保留在便携目录的 `.cas-backup-*` 文件夹中；更新失败时会尝试回滚。
+
+账号池会在每次新请求前按可用额度选账号。如果某次请求已被上游以 `429` 限流，该次请求会停止并显示原因；不会把同一条请求自动重发到另一个账号。额度刷新后，后续新请求会按当时的账号池状态重新选号。
+
+本仓库不存放开发项目源码。便携包内的第三方许可文件仍适用；EXE、Python 字节码和运行所需的 JavaScript 资源可能被逆向分析。
 
 ## 修改顶部推广
 

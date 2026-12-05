@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "topBanner": {
+    "enabled": true,
+    "badge": "推广",
+    "text": "欢迎使用 Codex 账号管理中心，点击查看最新版本与下载说明",
+    "ctaLabel": "查看发布",
+    "ctaUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases"
+  }
+}

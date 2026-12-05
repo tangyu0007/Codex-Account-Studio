@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.7",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.7/Codex-Account-Studio-portable.zip",
-  "sha256": "e29c94182948c6ce705fb8fedc6ea41fa8af6aafc66a1fcb583446c2519aeae4",
-  "size": 55533919,
-  "notes": "2026-12-05\n\n- 修复从本地 API 恢复单号登录时，Codex 更新了无关配置就提示“启用 API 后配置已被修改”的问题。\n- 恢复操作会核对当前连接仍属于 Account Studio，只还原接入 API 时改过的连接字段，保留后续新增的其他 Codex 设置；接口被其他工具接管时继续停止自动覆盖。"
+  "version": "0.1.11",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.11/Codex-Account-Studio-portable.zip",
+  "sha256": "8ede7a7525c75f1a72d491e738387b36044d0b5c2d3d636ec4067f449b509e6f",
+  "size": 55484559,
+  "notes": "2026-12-06\n\n- 缩短 Codex 输入框的用量胶囊并向左微调，移除「API 池」和 Token 总量，智商只显示分数。详情页仍可查看实际请求账号和 Token 记录。\n- 本地 API 接入时，Codex 左下角的「池」图标可打开账号池的 5 小时与周额度合计。账号卡取消单号的当前使用标记，点击单号启动可切回直连。\n- 关闭 Account Studio 主窗口会停止本地 API，重新打开时按原来的开关设置启动。\n- GitHub 提供标准便携版，小唐助手的私有服务仅随朋友版提供。"
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.6",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.6/Codex-Account-Studio-portable.zip",
-  "sha256": "e356258235a90338afa35cc7648e7850161ecf2bf3698228ce3a6bcd6a06637d",
-  "size": 55531297,
-  "notes": "2026-12-05\n\n- 公开更新记录从本版本重新开始，后续每次发布都会在下载仓库和 Release 页面写明具体变化。\n- Windows 便携包内置 Python 3.11.9、Node.js 24.20.0 和固定版本的账密登录依赖；完整解压后即可使用，无需另装 Python、Node.js 或执行 `pip install`。\n- 加入内置小唐助手朋友版能力；远程知识不可用时自动降级，不影响账号管理、本地 API 和本地 Codex。\n- 破甲中心按 GPT-5.6、GPT-6.0、GPT-6.1、GPT-6.2 分别保存模板、代数和固化版本，并加入主模型与目标模型分离、分类测试、检查点恢复、差异记录和手动固化流程。\n- 更新本地 API、多账号登录、额度与用量、账号图卡、设置页和中文错误提示；本地 API 开关移到“运行中”状态后并去掉重复文字标签。\n- 发布流程增加运行环境哈希固定、便携包完整性清单、源码与凭据泄露审计，以及旧版更新器的文件数和解压大小兼容检查。"
+  "version": "0.1.7",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.7/Codex-Account-Studio-portable.zip",
+  "sha256": "e29c94182948c6ce705fb8fedc6ea41fa8af6aafc66a1fcb583446c2519aeae4",
+  "size": 55533919,
+  "notes": "2026-12-05\n\n- 修复从本地 API 恢复单号登录时，Codex 更新了无关配置就提示“启用 API 后配置已被修改”的问题。\n- 恢复操作会核对当前连接仍属于 Account Studio，只还原接入 API 时改过的连接字段，保留后续新增的其他 Codex 设置；接口被其他工具接管时继续停止自动覆盖。"
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.5",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.5/Codex-Account-Studio-portable.zip",
-  "sha256": "fbd9ec61327319bec2645db0f3a36f7854cfc6c6cb0134a3f661eb06c40be8a9",
-  "size": 5570277,
-  "notes": "2026-12-05\n\n- 收起本地 API 首页持续显示的生图与最近请求失败提示；具体失败仍可在会话中心查看。\n- 5 小时与周额度保留账号池合计百分比，并补回进度条。进度条按已读取账号的总容量绘制，不把合计值误当成单账号百分比。\n- 缩窄侧栏，把更多宽度留给账号内容。\n- 设置页改为可操作的 Windows 开机自启、自动检查更新、自动测智与自动重置，并提供手动检查更新和常用入口。\n- 账号图卡底色改为按周剩余额度分级：高、适中、偏低、耗尽和未读取显示不同底色。"
+  "version": "0.1.6",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.6/Codex-Account-Studio-portable.zip",
+  "sha256": "e356258235a90338afa35cc7648e7850161ecf2bf3698228ce3a6bcd6a06637d",
+  "size": 55531297,
+  "notes": "2026-12-05\n\n- 公开更新记录从本版本重新开始，后续每次发布都会在下载仓库和 Release 页面写明具体变化。\n- Windows 便携包内置 Python 3.11.9、Node.js 24.20.0 和固定版本的账密登录依赖；完整解压后即可使用，无需另装 Python、Node.js 或执行 `pip install`。\n- 加入内置小唐助手朋友版能力；远程知识不可用时自动降级，不影响账号管理、本地 API 和本地 Codex。\n- 破甲中心按 GPT-5.6、GPT-6.0、GPT-6.1、GPT-6.2 分别保存模板、代数和固化版本，并加入主模型与目标模型分离、分类测试、检查点恢复、差异记录和手动固化流程。\n- 更新本地 API、多账号登录、额度与用量、账号图卡、设置页和中文错误提示；本地 API 开关移到“运行中”状态后并去掉重复文字标签。\n- 发布流程增加运行环境哈希固定、便携包完整性清单、源码与凭据泄露审计，以及旧版更新器的文件数和解压大小兼容检查。"
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.3",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.3/Codex-Account-Studio-portable.zip",
-  "sha256": "12b8faadc72c509a7cf7b0e8c6c2b526b116831941c924bb3b6937012029f920",
-  "size": 5481098,
-  "notes": "界面与更新功能改进"
+  "version": "0.1.4",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.4/Codex-Account-Studio-portable.zip",
+  "sha256": "4614a033f731b6e623fc0aa65ecb55eda2c7a98f15d28d46e977674810b2d26f",
+  "size": 5432118,
+  "notes": "2026-12-05\n\n- 将应用窗口、任务栏和可执行文件图标统一改为黄色手绘 C 图标，与账号管理界面的标识一致。\n- 精简本地 API 概览与账号工具栏：去掉重复说明和默认状态下的多余小字，提高关键按钮、额度和连接状态的字号。\n- 额度耗尽时显示服务端提供的预计重置时间；疑似降智时显示下次复测时间。没有可靠恢复时间时明确标注未知，复测通过后再更新状态。\n- 本地 API 的 5 小时与周额度改为显示账号池的合计百分比，不再显示平均值；单次请求遇到上游限流时明确说明后续请求的选号行为。\n- 公开仓库新增逐版本更新记录；每个 Release 页面和应用内更新说明显示对应版本的具体变化。\n- 发布前增加公开文件、ZIP 内容、哈希和签名审计，避免把开发源码或常见凭据文件误放进下载仓库。"
 }

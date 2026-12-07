@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.25",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.25/Codex-Account-Studio-portable.zip",
-  "sha256": "a3da814fd1a57b2c3e3178c5c1eed326ddc7180109feea670d5917fcdbd8f218",
-  "size": 55542873,
-  "notes": "2026-12-07\n\n- 本地 API 在单个账号额度用尽或登录失效时，若响应尚未输出，会在同一请求中尝试账号池中的其他可用账号。暂缓选择已被上游拒绝的账号。\n- 模型容量不足时，对未输出内容的请求只做一次备用账号补试。遵守上游要求的等待时间，避免反复请求同一模型。\n- 会话中心准确显示流式模型容量错误，修复误显示为“流式连接中断”的问题。\n- 修复重置卡弹窗与使用前复核未沿用网络代理配置的问题，连接失败时显示简洁中文提示。"
+  "version": "0.1.26",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.26/Codex-Account-Studio-portable.zip",
+  "sha256": "e04a4edc14c58be159b7c006055694d4304dac68eaa8e3d5890d6e3bd4b76bf8",
+  "size": 55542749,
+  "notes": "2026-12-07\n\n- 运行中每 5 分钟自动检查新版；离开后返回窗口也会检查，无需重启应用即可提示更新。\n- 更新检查跳过 GitHub 清单缓存，避免继续显示旧的「最新版本」。手动「检查更新」也会立即读取新清单。"
 }

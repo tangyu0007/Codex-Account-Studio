@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.26",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.26/Codex-Account-Studio-portable.zip",
-  "sha256": "e04a4edc14c58be159b7c006055694d4304dac68eaa8e3d5890d6e3bd4b76bf8",
-  "size": 55542749,
-  "notes": "2026-12-07\n\n- 运行中每 5 分钟自动检查新版；离开后返回窗口也会检查，无需重启应用即可提示更新。\n- 更新检查跳过 GitHub 清单缓存，避免继续显示旧的「最新版本」。手动「检查更新」也会立即读取新清单。"
+  "version": "0.1.28",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.28/Codex-Account-Studio-portable.zip",
+  "sha256": "398aae8d1c654f4aaa5c7bb455f0c71b2f6adb4fbbd929b10cd723aacbc0d065",
+  "size": 55593174,
+  "notes": "2026-12-09\n\n- 单号切换到本地 API 时，Codex 改用账号池网关身份，避免继续套用单号额度限制；保留原会话的连接标识以便继续使用。\n- 本地 API 接入区可选择思考档位，包括 Ultra；沿用当前档位仍可选。\n- 上游流在 HTTP 200 后意外断开时，暂缓选择对应账号 5 分钟；用户主动中断不会误伤账号。\n- Account Studio 关闭后，用量胶囊明确显示本地 API 已断开，不再保留上次的额度造成已连接的错觉。\n- 原会话切换账号池后，遇到加密推理片段与当前账号不匹配时，移除该片段并在同一账号重试一次。\n- 本地 API 连接声明使用本地会话压缩，避免请求已经不可用的旧压缩接口。"
 }

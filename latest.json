@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.31",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.31/Codex-Account-Studio-portable.zip",
-  "sha256": "89f8a1d2412c4ec1d837d53955297b1071ff93b73be96ae37ab769ddb94b101f",
-  "size": 55562006,
-  "notes": "2026-12-10\n\n- 接入本地 API 并重启 Codex 后，支持快速的模型可在思考档位弹窗左上角点击闪电切换速度。修复旧菜单从缓存加载后闪电开关不出现的问题。\n- 普通提交和排队提交都会保留所选速度档位。支持极速的模型也可选择该档，实际使用的速度档位以服务端响应为准。\n- 支持保存同一 Team 工作区的多个成员账号。账号切换、本地 API 成员资格和额度缓存按成员独立处理。\n- 重新导入已保存的成员时保留原账号卡。先前被覆盖的成员可重新登录或从 Cockpit Tools 导入恢复。"
+  "version": "0.1.33",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.33/Codex-Account-Studio-portable.zip",
+  "sha256": "6eae2821ace58febef3b57b9972c20dc4c6d24f726fc88b12d9541787cad9cec",
+  "size": 55598187,
+  "notes": "2026-12-10\n\n- 切换到 Account Studio 本地 API 时，兼容其他工具使用的 `localhost`、IPv4 和 IPv6 本机接口，保留旧会话绑定的接口名。\n- 旧本地接口已被删除时，可根据同一 Codex 配置目录内的备份和会话记录恢复接入。切回原连接时，会还原接入前的接口配置。\n- 旧本地模型列表丢失或损坏时，优先使用可用缓存。缓存不可用时，由 Codex 加载默认模型列表。"
 }

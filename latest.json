@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.28",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.28/Codex-Account-Studio-portable.zip",
-  "sha256": "398aae8d1c654f4aaa5c7bb455f0c71b2f6adb4fbbd929b10cd723aacbc0d065",
-  "size": 55593174,
-  "notes": "2026-12-09\n\n- 单号切换到本地 API 时，Codex 改用账号池网关身份，避免继续套用单号额度限制；保留原会话的连接标识以便继续使用。\n- 本地 API 接入区可选择思考档位，包括 Ultra；沿用当前档位仍可选。\n- 上游流在 HTTP 200 后意外断开时，暂缓选择对应账号 5 分钟；用户主动中断不会误伤账号。\n- Account Studio 关闭后，用量胶囊明确显示本地 API 已断开，不再保留上次的额度造成已连接的错觉。\n- 原会话切换账号池后，遇到加密推理片段与当前账号不匹配时，移除该片段并在同一账号重试一次。\n- 本地 API 连接声明使用本地会话压缩，避免请求已经不可用的旧压缩接口。"
+  "version": "0.1.31",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.31/Codex-Account-Studio-portable.zip",
+  "sha256": "89f8a1d2412c4ec1d837d53955297b1071ff93b73be96ae37ab769ddb94b101f",
+  "size": 55562006,
+  "notes": "2026-12-10\n\n- 接入本地 API 并重启 Codex 后，支持快速的模型可在思考档位弹窗左上角点击闪电切换速度。修复旧菜单从缓存加载后闪电开关不出现的问题。\n- 普通提交和排队提交都会保留所选速度档位。支持极速的模型也可选择该档，实际使用的速度档位以服务端响应为准。\n- 支持保存同一 Team 工作区的多个成员账号。账号切换、本地 API 成员资格和额度缓存按成员独立处理。\n- 重新导入已保存的成员时保留原账号卡。先前被覆盖的成员可重新登录或从 Cockpit Tools 导入恢复。"
 }

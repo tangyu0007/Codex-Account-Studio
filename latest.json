@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.33",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.33/Codex-Account-Studio-portable.zip",
-  "sha256": "6eae2821ace58febef3b57b9972c20dc4c6d24f726fc88b12d9541787cad9cec",
-  "size": 55598187,
-  "notes": "2026-12-10\n\n- 切换到 Account Studio 本地 API 时，兼容其他工具使用的 `localhost`、IPv4 和 IPv6 本机接口，保留旧会话绑定的接口名。\n- 旧本地接口已被删除时，可根据同一 Codex 配置目录内的备份和会话记录恢复接入。切回原连接时，会还原接入前的接口配置。\n- 旧本地模型列表丢失或损坏时，优先使用可用缓存。缓存不可用时，由 Codex 加载默认模型列表。"
+  "version": "0.1.34",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.34/Codex-Account-Studio-portable.zip",
+  "sha256": "4ad6be7bd61bcdcd2733dc6f6642934affbf8b1561b966c89e1aeee755d440dc",
+  "size": 55598521,
+  "notes": "2026-12-10\n\n- 单账号卡片根据 Codex 桌面窗口更新运行标记。关闭 Codex 后可用原账号再次启动，保留已经保存的登录。"
 }

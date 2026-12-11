@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.35",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.35/Codex-Account-Studio-portable.zip",
-  "sha256": "d87291e751a70a468b68f275a79e4c60a07b8161fa3224b4d2c76cef1c8222f7",
-  "size": 55612669,
-  "notes": "2026-12-10\n\n- 接入本地 API 后，原先使用 Codex 内置 OpenAI 接口的旧会话也会走本机接口，修复续聊时出现的 `401 invalid_api_key`。\n- 更新包下载遇到连接中断时会重试和续传，并尝试 Windows 系统 TLS。下载失败时可从弹窗打开浏览器下载。"
+  "version": "0.1.36",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.36/Codex-Account-Studio-portable.zip",
+  "sha256": "3504c9c5885ad51301d335323606fa598a10c0c4492e05ab36e71127de4fe44d",
+  "size": 55628650,
+  "notes": "2026-12-11\n\n- 修复接入本地 API 后 Codex 内置生图不可用的问题。接入时保留 ChatGPT 登录，或从同一账号的备份和账号库恢复授权。对话和生图请求使用本地网关密钥，由账号池分配。\n- 修复 Windows 上 OAuth 授权找不到可启动的 Codex CLI 的问题。优先使用桌面版自带的 CLI，授权成功后从临时目录导入账号，避免覆盖当前 Codex 登录。"
 }

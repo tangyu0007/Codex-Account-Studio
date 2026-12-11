@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.36",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.36/Codex-Account-Studio-portable.zip",
-  "sha256": "3504c9c5885ad51301d335323606fa598a10c0c4492e05ab36e71127de4fe44d",
-  "size": 55628650,
-  "notes": "2026-12-11\n\n- 修复接入本地 API 后 Codex 内置生图不可用的问题。接入时保留 ChatGPT 登录，或从同一账号的备份和账号库恢复授权。对话和生图请求使用本地网关密钥，由账号池分配。\n- 修复 Windows 上 OAuth 授权找不到可启动的 Codex CLI 的问题。优先使用桌面版自带的 CLI，授权成功后从临时目录导入账号，避免覆盖当前 Codex 登录。"
+  "version": "0.1.37",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.37/Codex-Account-Studio-portable.zip",
+  "sha256": "4bfe989f0562ad490f4a0fc80d92038ab91cf9c4b24a513447fee9ee0f4e24c5",
+  "size": 55632639,
+  "notes": "2026-12-11\n\n- 应用更新显示下载百分比、大小和重试次数，并提示校验、解压和重启阶段。改善慢速连接和续传被服务器拒绝时的恢复，弹窗随时可打开浏览器下载。\n- 会话中心保留上游模型容量错误，避免被客户端随后断开覆盖。模型首字前确认容量已满时，按现有规则有限重试。\n- 接入本地 API 时，如果配置中的旧模型目录已无法读取，自动尝试可用缓存或 Codex 自带模型列表。"
 }

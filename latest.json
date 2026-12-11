@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.38",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.38/Codex-Account-Studio-portable.zip",
-  "sha256": "42fc3f7f6b1759fbfcc1abb45bb6726fc511856ab2cc350681f7c6b530538baa",
-  "size": 55633030,
-  "notes": "2026-12-11\n\n- GitHub 短时间返回不同版本的更新清单和签名时，自动从同一提交重新获取并验证。"
+  "version": "0.1.39",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.39/Codex-Account-Studio-portable.zip",
+  "sha256": "80f35d44cc803d4ee2da5ef9fbe6c3fc6d87c3e570cbf6982f0a8ca1a55ba6a0",
+  "size": 55642997,
+  "notes": "2026-12-11\n\n- OAuth 授权时显示本次会话的授权链接，支持点击在默认浏览器中打开或复制完整链接。浏览器未自动弹出时，也可以手动完成同一次授权。"
 }

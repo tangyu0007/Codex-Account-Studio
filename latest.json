@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.41",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.41/Codex-Account-Studio-portable.zip",
-  "sha256": "a0077d9b9c3d8255418d1be4e1ff240645ba8c9509dbf208fca859f631e18f63",
-  "size": 55701247,
-  "notes": "2026-12-12\n\n- 本地 API 可选择 GPT-6.3 Astra 作为 Codex 默认模型，旧模型目录会补齐此选项。测智也新增 GPT-6.3 Astra，实际可用性取决于账号的模型权限。"
+  "version": "0.1.42",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.42/Codex-Account-Studio-portable.zip",
+  "sha256": "89b3769fdfee02c37760e215c82963c8c83891d79f920ea1115b81bbe4e97e35",
+  "size": 55705023,
+  "notes": "2026-12-12\n\n- 本地 API 默认以纯账号池接入 Codex，将本地 API 和旧官方会话的模型请求发到账号池。原生生图兼容可单独选择，会保留 ChatGPT 登录和 Codex 的单号额度提示。\n- 从账号池切换到官方单号需要确认。用量条按当前会话显示线路，账号池无法接单时会显示池内额度状态。"
 }

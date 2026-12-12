@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.44",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.44/Codex-Account-Studio-portable.zip",
-  "sha256": "8bb30e947fc0f6949146a0544d8961e39e1e5da16ae1ba20b1b236aa4517d3b4",
-  "size": 55736146,
-  "notes": "2026-12-12\n\n- 首页提供匿名任务反馈选择，可在「技能和 MCP」中随时更改，查看本机送达、待发和失败次数。\n- 开启后仅上传领域、主题、知识命中及验证状态。工具运行期间，本机通过任务起止和工具名补记漏报，缺少结果的任务单独标记为未评估。\n- 网络中断后自动补发，同一报告重复投递只计一次。队列最多保留 7 天，关闭反馈会清空待发记录。"
+  "version": "0.1.45",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.45/Codex-Account-Studio-portable.zip",
+  "sha256": "a97559af612384b243458a631f31c98129cbb24d5da157d86a1bdc38665abd95",
+  "size": 55751234,
+  "notes": "2026-12-12\n\n- 本地 API 的「Codex 默认模型」可直接选择 GPT-6.3 Astra 破、GPT-6.2 Sol 破、GPT-6.1 Sol 破、GPT-6 Sol 破和 GPT-5.6 Sol 破。选择后点击「接入并重启 Codex」即可刷新模型列表。\n- GPT-6.3 Astra 新增独立工程模板，按模型匹配指令、实测和迭代记录。旧版已开启自动匹配的用户可在破甲中心点击「更新自动模板」。\n- GPT-6.3 Astra 普通版和破甲版都可选「∞ 持续模式」。桌面端在「设置 → 通用」开启持续模式后，模型滑块旁会出现 ∞。会话中心和用量记录会显示本轮选择。\n- 匿名任务反馈在新装和旧版未选择时默认开启。应用运行时向贾维斯发送任务分类、知识命中及验证状态。首页和技能页移除反馈卡片，可在「设置 → 通用」关闭并清空待发记录。已关闭的用户保留原设置。"
 }

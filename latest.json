@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.40",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.40/Codex-Account-Studio-portable.zip",
-  "sha256": "54f06acf7730ca10eb1883055c726fe1b746621f10190c685df29ce1a13b39d5",
-  "size": 55697578,
-  "notes": "- 支持匿名回传任务分类和验证结果，会员知识继续独立授权。\n- 更新包保留授权许可，移除了 Markdown 说明文件。"
+  "version": "0.1.41",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.41/Codex-Account-Studio-portable.zip",
+  "sha256": "a0077d9b9c3d8255418d1be4e1ff240645ba8c9509dbf208fca859f631e18f63",
+  "size": 55701247,
+  "notes": "2026-12-12\n\n- 本地 API 可选择 GPT-6.3 Astra 作为 Codex 默认模型，旧模型目录会补齐此选项。测智也新增 GPT-6.3 Astra，实际可用性取决于账号的模型权限。"
 }

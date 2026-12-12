@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.42",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.42/Codex-Account-Studio-portable.zip",
-  "sha256": "89b3769fdfee02c37760e215c82963c8c83891d79f920ea1115b81bbe4e97e35",
-  "size": 55705023,
-  "notes": "2026-12-12\n\n- 本地 API 默认以纯账号池接入 Codex，将本地 API 和旧官方会话的模型请求发到账号池。原生生图兼容可单独选择，会保留 ChatGPT 登录和 Codex 的单号额度提示。\n- 从账号池切换到官方单号需要确认。用量条按当前会话显示线路，账号池无法接单时会显示池内额度状态。"
+  "version": "0.1.43",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.43/Codex-Account-Studio-portable.zip",
+  "sha256": "8ab11378252297c2a4eb9badc0bde2362c897a5e2c12904f82f6c75367b30e0c",
+  "size": 55710174,
+  "notes": "2026-12-12\n\n- 检查更新时先确认 GitHub 主分支的提交，再从同一提交读取并校验清单和签名，避免旧缓存把已安装版本误报为最新版本。\n- 侧栏设置上方新增更新日志，顶部介绍 GPT-6.3 Astra 的持续推理、音频与视频理解，以及工具内的接入方式。\n- 底部版本卡重新排版，更新记录显示上次实际安装的版本。"
 }

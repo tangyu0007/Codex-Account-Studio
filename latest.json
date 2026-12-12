@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.43",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.43/Codex-Account-Studio-portable.zip",
-  "sha256": "8ab11378252297c2a4eb9badc0bde2362c897a5e2c12904f82f6c75367b30e0c",
-  "size": 55710174,
-  "notes": "2026-12-12\n\n- 检查更新时先确认 GitHub 主分支的提交，再从同一提交读取并校验清单和签名，避免旧缓存把已安装版本误报为最新版本。\n- 侧栏设置上方新增更新日志，顶部介绍 GPT-6.3 Astra 的持续推理、音频与视频理解，以及工具内的接入方式。\n- 底部版本卡重新排版，更新记录显示上次实际安装的版本。"
+  "version": "0.1.44",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.44/Codex-Account-Studio-portable.zip",
+  "sha256": "8bb30e947fc0f6949146a0544d8961e39e1e5da16ae1ba20b1b236aa4517d3b4",
+  "size": 55736146,
+  "notes": "2026-12-12\n\n- 首页提供匿名任务反馈选择，可在「技能和 MCP」中随时更改，查看本机送达、待发和失败次数。\n- 开启后仅上传领域、主题、知识命中及验证状态。工具运行期间，本机通过任务起止和工具名补记漏报，缺少结果的任务单独标记为未评估。\n- 网络中断后自动补发，同一报告重复投递只计一次。队列最多保留 7 天，关闭反馈会清空待发记录。"
 }

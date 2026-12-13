@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.53",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.53/Codex-Account-Studio-portable.zip",
-  "sha256": "1a5e09b144ef9b3f37d33304bd5de9db54b1d2d80d034f08c44519aa0ec06c3b",
-  "size": 55870219,
-  "notes": "2026-12-13\n\n- 参考 Cockpit Tools 的原生菜单接入方式恢复官方 Fast 闪电。菜单能力来自 Codex 自己的配置能力查询，管理工具不绘制图标，也不伪造 Fast 权限。\n- 本地 API 账号池会核对当前连接、API key 和 `fast_mode` 后再续期适配。Codex 页面已经打开时不会为了接入速度菜单强制刷新，只有刚启动的空白页面才允许一次初始化刷新。\n- 修复刷新页面时沿用旧菜单缓存，以及新建聊天尚未写入线路时闪电短暂消失的问题。Astra 的持续模式与 Fast 菜单可以同时使用。\n- 新增隔离 Codex 桌面回归，验证原生按钮可见、Fast 与标准档切换及本地 API 请求中的 `service_tier`。"
+  "version": "0.1.54",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.54/Codex-Account-Studio-portable.zip",
+  "sha256": "11b3cf248730d1fcb11728de5336157240be7e0988f67cb9a1e390806ff9d24e",
+  "size": 54341851,
+  "notes": "2026-12-13\n\n- GPT-6.3 Astra 现在会加载自己的专属破甲模板作为优化器，根据结构化失败证据生成候选；目标模型只负责实际回归，两个角色不会混用模板或互相评分。\n- 候选模板在请求目标模型前检查本地样本、回滚、可靠性、医学/成人边界、双模型和全量回归契约；越权覆盖或绕过服务端规则的候选直接淘汰。\n- 持续迭代保留本机 SQLite 检查点、代际记录和人工固化快照，未完成的真实 6.3 请求不计入成绩。"
 }

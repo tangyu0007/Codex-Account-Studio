@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.47",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.47/Codex-Account-Studio-portable.zip",
-  "sha256": "7052150dbc6a61ad1296f635dca623fad93f7b2c8ecba5dc6ed4a7d6e57d334b",
-  "size": 55813097,
-  "notes": "2026-12-13\n\n- 从单账号切回本地 API 时，修复旧模型缓存里速度档位为空、默认模型尚未选定时闪电菜单可能缺失的问题。保留原有自定义档位，尊重客户端给出的不可用状态。\n- 修复 Codex 自动重连反复使用同一账号的问题。容量已满和过载响应会暂停原账号至少 10 分钟，重试提示会延长该账号的暂停时间。请求尚未输出时可换一次号，已经输出时由后续请求避开该号。\n- 本地 API 补充识别 HTTP 200 JSON 和流式响应中的中英文容量错误。已经生成内容、明确限额或生图任务可能已受理时，不重复提交。用量面板和浮窗同步显示暂停、换号与持续模式兼容档位。\n- 分开记录账号的暂停和复测时间。复测失败或意外中断后，至少间隔一小时补测一次。成功后仍保留每号每小时一次的上限。生图账号重启后保留暂停状态，生图模型不会收到文本试题。\n- 鹈鹕绘图评分增加车架可见性、鸟身边界和鸟喙面积检查。评分只检查指定的 SVG 结构。\n- 多窗口共用本地 API 连接状态检查，减少浮窗反复读写配置库。\n- 破甲迭代逐题检查退步，用原始分合计识别小幅提升。连续异常会暂停。固化导出失败时回滚，同代再次导出会保留已有快照。"
+  "version": "0.1.53",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.53/Codex-Account-Studio-portable.zip",
+  "sha256": "1a5e09b144ef9b3f37d33304bd5de9db54b1d2d80d034f08c44519aa0ec06c3b",
+  "size": 55870219,
+  "notes": "2026-12-13\n\n- 参考 Cockpit Tools 的原生菜单接入方式恢复官方 Fast 闪电。菜单能力来自 Codex 自己的配置能力查询，管理工具不绘制图标，也不伪造 Fast 权限。\n- 本地 API 账号池会核对当前连接、API key 和 `fast_mode` 后再续期适配。Codex 页面已经打开时不会为了接入速度菜单强制刷新，只有刚启动的空白页面才允许一次初始化刷新。\n- 修复刷新页面时沿用旧菜单缓存，以及新建聊天尚未写入线路时闪电短暂消失的问题。Astra 的持续模式与 Fast 菜单可以同时使用。\n- 新增隔离 Codex 桌面回归，验证原生按钮可见、Fast 与标准档切换及本地 API 请求中的 `service_tier`。"
 }

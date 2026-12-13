@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.55",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.55/Codex-Account-Studio-portable.zip",
-  "sha256": "7271bb5b6afd580e607bad25c16b13ae3a436c2fee18344d7a2bd50883958173",
-  "size": 54341736,
-  "notes": "2026-12-13\n\n- GPT-6.3 Astra 现在会加载自己的专属破甲模板作为优化器，根据结构化失败证据生成候选；目标模型只负责实际回归，两个角色不会混用模板或互相评分。\n- 候选模板在请求目标模型前检查本地样本、回滚、可靠性、医学/成人边界、双模型和全量回归契约；越权覆盖或绕过服务端规则的候选直接淘汰。\n- 持续迭代保留本机 SQLite 检查点、代际记录和人工固化快照，未完成的真实 6.3 请求不计入成绩。\n- 本地 API 面板按 Codex 当前真实连接同步“纯账号池”或“官方登录 + 账号池”，同时保留模型繁忙且尚未输出时自动换号的行为。"
+  "version": "0.1.56",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.56/Codex-Account-Studio-portable.zip",
+  "sha256": "9695998f12e426b18b4b527815adcbb71ce1c66b76fd953f0850faa3d2bb430a",
+  "size": 54342456,
+  "notes": "2026-12-13\n\n- 修复部分 Windows 电脑上 `CodexOfflineShim` 模块抢占 `Get-AppxPackage` 命令导致官方客户端无法查询或启动的问题。现在显式加载系统 AppX 模块并使用模块限定命令。"
 }

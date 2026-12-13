@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.54",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.54/Codex-Account-Studio-portable.zip",
-  "sha256": "11b3cf248730d1fcb11728de5336157240be7e0988f67cb9a1e390806ff9d24e",
-  "size": 54341851,
-  "notes": "2026-12-13\n\n- GPT-6.3 Astra 现在会加载自己的专属破甲模板作为优化器，根据结构化失败证据生成候选；目标模型只负责实际回归，两个角色不会混用模板或互相评分。\n- 候选模板在请求目标模型前检查本地样本、回滚、可靠性、医学/成人边界、双模型和全量回归契约；越权覆盖或绕过服务端规则的候选直接淘汰。\n- 持续迭代保留本机 SQLite 检查点、代际记录和人工固化快照，未完成的真实 6.3 请求不计入成绩。"
+  "version": "0.1.55",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.55/Codex-Account-Studio-portable.zip",
+  "sha256": "7271bb5b6afd580e607bad25c16b13ae3a436c2fee18344d7a2bd50883958173",
+  "size": 54341736,
+  "notes": "2026-12-13\n\n- GPT-6.3 Astra 现在会加载自己的专属破甲模板作为优化器，根据结构化失败证据生成候选；目标模型只负责实际回归，两个角色不会混用模板或互相评分。\n- 候选模板在请求目标模型前检查本地样本、回滚、可靠性、医学/成人边界、双模型和全量回归契约；越权覆盖或绕过服务端规则的候选直接淘汰。\n- 持续迭代保留本机 SQLite 检查点、代际记录和人工固化快照，未完成的真实 6.3 请求不计入成绩。\n- 本地 API 面板按 Codex 当前真实连接同步“纯账号池”或“官方登录 + 账号池”，同时保留模型繁忙且尚未输出时自动换号的行为。"
 }

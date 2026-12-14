@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.56",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.56/Codex-Account-Studio-portable.zip",
-  "sha256": "9695998f12e426b18b4b527815adcbb71ce1c66b76fd953f0850faa3d2bb430a",
-  "size": 54342456,
-  "notes": "2026-12-13\n\n- 修复部分 Windows 电脑上 `CodexOfflineShim` 模块抢占 `Get-AppxPackage` 命令导致官方客户端无法查询或启动的问题。现在显式加载系统 AppX 模块并使用模块限定命令。"
+  "version": "0.1.60",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.60/Codex-Account-Studio-portable.zip",
+  "sha256": "dd49c521eef307f3476e15472fb408a538d0a60d4580e75e08045e47fcee533e",
+  "size": 54365585,
+  "notes": "2026-12-15\n\n- OAuth 添加账号自动准备官方设备授权地址，弹窗显示地址和一次性验证码，支持复制链接或打开默认浏览器。\n- 账密+2FA 支持多行顺序自动登录，单个失败会显示具体行并继续处理后续账号。\n- 修复线上更新清单停留在 v0.1.56 的问题，当前公开更新版本为 v0.1.60。\n- 订阅已过期的账号卡片会按当前状态显示 Free，不再沿用旧的 Plus 标签。"
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.61",
-  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.61/Codex-Account-Studio-portable.zip",
-  "sha256": "2b604c41e10048ecaff0dc66724f418f234f1c0bab94daed0f751abd19dfc39e",
-  "size": 54365801,
-  "notes": "2026-12-15\n\n- OAuth 授权链接旁直接提供复制按钮，复制期间后台授权继续运行，账号弹窗仍可切换其他入口。\n- 本地 API 接入固定沿用当前 Codex 模型和思考档位，默认纯账号池，隐藏旧版的三个配置下拉框，并清理旧偏好。\n- 修复 OAuth 后台任务完成或失败时覆盖其他账号入口操作状态的问题。\n- Fast 闪电继续使用 Codex 官方能力查询，补充客户端版本、账号权限、模型和接入状态的诊断说明；持续模式的 ∞ 与 Fast 权限独立。"
+  "version": "0.1.62",
+  "assetUrl": "https://github.com/tangyu0007/Codex-Account-Studio/releases/download/v0.1.62/Codex-Account-Studio-portable.zip",
+  "sha256": "6770d26c9db4c5a286d1bb94f098f973dac77f99067b32b24968b5dce03e0d7d",
+  "size": 54366508,
+  "notes": "2026-12-15\n\n- OAuth 授权后台完成时会识别当前账号入口，用户切换到其他入口后不会被自动关闭或覆盖操作状态。\n- 继续保留授权链接旁复制按钮、本地 API 沿用当前模型和思考档位、纯账号池默认值以及官方 Fast 能力诊断。\n- 模型繁忙且尚未输出时继续按账号池策略有限换号，官方登录 + 账号池仍由 Codex 原生能力决定。"
 }
